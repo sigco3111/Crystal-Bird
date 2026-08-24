@@ -64,7 +64,7 @@ export class Application {
 
     this.audioManager = new AudioManager(this.loadingManager.get(), false);
 
-    this.modelLoader.load('/models/bird.glb', (flowfieldSystem) => {
+    this.modelLoader.load('models/bird.glb', (flowfieldSystem) => {
       if (flowfieldSystem) {
         this.guiManager.addFlowfieldControls(flowfieldSystem);
       }
