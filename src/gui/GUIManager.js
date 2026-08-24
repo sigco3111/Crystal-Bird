@@ -6,7 +6,7 @@ export class GUIManager {
     this.debugMode = urlParams.get('mode') === 'debug';
 
     if (this.debugMode) {
-      this.pane = new Pane({ title: 'Controls', expanded: false });
+      this.pane = new Pane({ title: '컨트롤', expanded: false });
     } else {
       this.pane = null;
     }
@@ -54,7 +54,7 @@ export class GUIManager {
 
   setupShaderControls() {
     if (!this.pane) return;
-    const folder = this.pane.addFolder({ title: 'Shader Material' });
+    const folder = this.pane.addFolder({ title: '셰이더 머티리얼' });
     folder
       .addBinding(this.params.shader, 'mosaic', { min: 1, max: 40, step: 0.1 })
       .on('change', (ev) => {
@@ -64,7 +64,7 @@ export class GUIManager {
 
   setupColorControls() {
     if (!this.pane) return;
-    const folder = this.pane.addFolder({ title: 'Colors' });
+    const folder = this.pane.addFolder({ title: '색상' });
     folder
       .addBinding(this.params.colors, 'glowColor', { view: 'color' })
       .on('change', (ev) => {
@@ -79,7 +79,7 @@ export class GUIManager {
 
   setupSparkleControls() {
     if (!this.pane) return;
-    const folder = this.pane.addFolder({ title: 'Sparkle Particles' });
+    const folder = this.pane.addFolder({ title: '반짝임 입자' });
     folder
       .addBinding(this.params.sparkle, 'size', { min: 0.1, max: 5, step: 0.1 })
       .on('change', (ev) => {
@@ -94,7 +94,7 @@ export class GUIManager {
 
   setupBloomControls() {
     if (!this.pane) return;
-    const folder = this.pane.addFolder({ title: 'Bloom Effect' });
+    const folder = this.pane.addFolder({ title: '블룸 효과' });
     folder
       .addBinding(this.params.bloom, 'strength', { min: 0, max: 3, step: 0.01 })
       .on('change', (ev) => {
@@ -118,7 +118,7 @@ export class GUIManager {
 
   setupGlowControls() {
     if (!this.pane) return;
-    const folder = this.pane.addFolder({ title: 'Glow Effect' });
+    const folder = this.pane.addFolder({ title: '글로우 효과' });
     folder
       .addBinding(this.params.glow, 'intensity', {
         min: 0,
@@ -132,7 +132,7 @@ export class GUIManager {
 
   setupChromaticAberrationControls() {
     if (!this.pane) return;
-    const folder = this.pane.addFolder({ title: 'Chromatic Aberration' });
+    const folder = this.pane.addFolder({ title: '색수차' });
     folder
       .addBinding(this.params.chromatic, 'aberration', {
         min: 0,
@@ -147,7 +147,7 @@ export class GUIManager {
 
   setupFilmGrainControls() {
     if (!this.pane) return;
-    const folder = this.pane.addFolder({ title: 'Film Grain' });
+    const folder = this.pane.addFolder({ title: '필름 그레인' });
     folder
       .addBinding(this.params.filmGrain, 'intensity', {
         min: 0,
@@ -162,7 +162,7 @@ export class GUIManager {
   addFlowfieldControls(flowfieldSystem) {
     if (!this.pane || !flowfieldSystem) return;
 
-    const folder = this.pane.addFolder({ title: 'Flowfield Particles' });
+    const folder = this.pane.addFolder({ title: '플로우필드 입자' });
 
     folder
       .addBinding(this.params.flowfield, 'size', { min: 1, max: 30, step: 0.5 })
@@ -223,7 +223,7 @@ export class GUIManager {
     this.cloudBackground = cloudBackground;
 
     const folder = this.pane.addFolder({
-      title: 'Cloud Background',
+      title: '구름 배경',
       expanded: false,
     });
     folder
@@ -244,13 +244,13 @@ export class GUIManager {
     const branches = crystallineBranches.getBranchesData();
     if (branches && branches.length > 0) {
       const branchFolder = this.pane.addFolder({
-        title: 'Branches',
+        title: '나뭇가지',
         expanded: false,
       });
 
       branches.forEach(({ params, index }) => {
         const folder = branchFolder.addFolder({
-          title: `Branch ${index + 1}`,
+          title: `나뭇가지 ${index + 1}`,
           expanded: false,
         });
 
@@ -259,7 +259,7 @@ export class GUIManager {
             min: -2,
             max: 2,
             step: 0.05,
-            label: 'Start X',
+            label: '시점 X',
           })
           .on('change', () => crystallineBranches.rebuildBranch(index));
         folder
@@ -267,7 +267,7 @@ export class GUIManager {
             min: -2,
             max: 2,
             step: 0.05,
-            label: 'Start Y',
+            label: '시점 Y',
           })
           .on('change', () => crystallineBranches.rebuildBranch(index));
         folder
@@ -275,7 +275,7 @@ export class GUIManager {
             min: -2,
             max: 2,
             step: 0.05,
-            label: 'Start Z',
+            label: '시점 Z',
           })
           .on('change', () => crystallineBranches.rebuildBranch(index));
         folder
@@ -283,7 +283,7 @@ export class GUIManager {
             min: -2,
             max: 2,
             step: 0.05,
-            label: 'End X',
+            label: '종점 X',
           })
           .on('change', () => crystallineBranches.rebuildBranch(index));
         folder
@@ -291,7 +291,7 @@ export class GUIManager {
             min: -2,
             max: 2,
             step: 0.05,
-            label: 'End Y',
+            label: '종점 Y',
           })
           .on('change', () => crystallineBranches.rebuildBranch(index));
         folder
@@ -299,7 +299,7 @@ export class GUIManager {
             min: -2,
             max: 2,
             step: 0.05,
-            label: 'End Z',
+            label: '종점 Z',
           })
           .on('change', () => crystallineBranches.rebuildBranch(index));
         folder
@@ -307,7 +307,7 @@ export class GUIManager {
             min: -0.2,
             max: 0.2,
             step: 0.005,
-            label: 'Sag',
+            label: '처짐',
           })
           .on('change', () => crystallineBranches.rebuildBranch(index));
         folder
@@ -315,7 +315,7 @@ export class GUIManager {
             min: 0.005,
             max: 0.05,
             step: 0.002,
-            label: 'Radius',
+            label: '반지름',
           })
           .on('change', () => crystallineBranches.rebuildBranch(index));
       });
@@ -324,13 +324,13 @@ export class GUIManager {
     const crystals = crystallineBranches.getCrystals();
     if (crystals && crystals.length > 0) {
       const crystalFolder = this.pane.addFolder({
-        title: 'Crystals',
+        title: '수정',
         expanded: false,
       });
 
       crystals.forEach(({ group, material, params, index }) => {
         const folder = crystalFolder.addFolder({
-          title: `Crystal ${index + 1}`,
+          title: `수정 ${index + 1}`,
           expanded: false,
         });
 
@@ -369,7 +369,7 @@ export class GUIManager {
             min: 0,
             max: Math.PI * 2,
             step: 0.1,
-            label: 'Rotation',
+            label: '회전',
           })
           .on('change', (ev) => {
             group.rotation.z = ev.value;
@@ -379,13 +379,13 @@ export class GUIManager {
             min: 0.01,
             max: 0.2,
             step: 0.005,
-            label: 'Scale',
+            label: '크기',
           })
           .on('change', (ev) => {
             group.scale.setScalar(ev.value);
           });
         folder
-          .addBinding(params, 'color', { view: 'color', label: 'Color' })
+          .addBinding(params, 'color', { view: 'color', label: '색상' })
           .on('change', (ev) => {
             material.uniforms.uColor.value.set(ev.value);
           });

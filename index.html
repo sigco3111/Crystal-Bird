@@ -1652,7 +1652,7 @@
         }
       }
     </style>
-    <title>Crystal Bird — Flowfield Particles</title>
+    <title>크리스탈 버드 — 플로우필드 입자</title>
   </head>
 
   <body>
@@ -1662,16 +1662,16 @@
         <div class="crystal-loader-progress">
           <div class="crystal-loader-progress-bar"></div>
           <div class="crystal-loader-progress-text">0%</div>
-          <div class="crystal-loader-hint">Loading experience</div>
+          <div class="crystal-loader-hint">경험을 불러오는 중</div>
         </div>
         <div class="crystal-loader-buttons">
           <button class="crystal-btn crystal-btn-music" disabled>
             <span class="crystal-btn-icon">♪</span>
-            Explore with Music
+            음악과 함께 시작
           </button>
           <button class="crystal-btn crystal-btn-silent" disabled>
             <span class="crystal-btn-icon">◇</span>
-            Explore without Music
+            음악 없이 시작
           </button>
         </div>
       </div>
@@ -1683,7 +1683,7 @@
           href="https://github.com/SahilK-027/Crystal-Bird"
           target="_blank"
           class="nav-link"
-          >Source</a
+          >소스</a
         >
         <a href="https://github.com/SahilK-027" target="_blank" class="nav-link"
           >GitHub</a
@@ -1703,15 +1703,14 @@
           <span class="tag">Three.js</span>
         </div>
         <p class="subtitle">
-          Interactive 3D experience featuring crystal bird geometry with
-          GPGPU-powered flowfield particle animation and real-time
-          post-processing effects.
+          결정체 형상의 새가 GPGPU로 구동되는 플로우필드 입자 애니메이션과 실시간
+          후처리 효과와 함께 살아 움직이는 인터랙티브 3D 경험.
         </p>
       </div>
 
       <div class="meta-section">
         <div class="meta-item">
-          <span class="meta-label">Created By</span>
+          <span class="meta-label">제작자</span>
           <span class="meta-value"
             ><a href="https://github.com/SahilK-027" target="_blank"
               >SahilK-027</a
@@ -1719,7 +1718,7 @@
           >
         </div>
         <div class="meta-item">
-          <span class="meta-label">3D Model</span>
+          <span class="meta-label">3D 모델</span>
           <span class="meta-value"
             ><a
               href="https://sketchfab.com/3d-models/bee-eater-7d9d998d873248ed9a0179b752bdf472"
@@ -1730,7 +1729,7 @@
           >
         </div>
         <div class="meta-item">
-          <span class="meta-label">Music</span>
+          <span class="meta-label">음악</span>
           <span class="meta-value"
             ><a
               href="https://pixabay.com/users/metriko-51027196/"
@@ -1769,8 +1768,8 @@
         <div class="onboarding-icon">
           <i class="fa-solid fa-feather"></i>
         </div>
-        <h3 class="onboarding-title">Welcome to Crystal Bird</h3>
-        <p class="onboarding-subtitle">Here's how to explore the experience</p>
+        <h3 class="onboarding-title">크리스탈 버드에 오신 것을 환영합니다</h3>
+        <p class="onboarding-subtitle">이 경험을 즐기는 방법을 알려드릴게요</p>
       </div>
 
       <div class="onboarding-tips">
@@ -1779,8 +1778,8 @@
             <i class="fa-solid fa-hand-pointer"></i>
           </div>
           <div class="onboarding-tip-content">
-            <span class="onboarding-tip-key">Drag</span>
-            <p class="onboarding-tip-desc">Orbit around the scene</p>
+            <span class="onboarding-tip-key">드래그</span>
+            <p class="onboarding-tip-desc">장면을 궤도 회전</p>
           </div>
         </div>
 
@@ -1789,8 +1788,8 @@
             <i class="fa-solid fa-magnifying-glass-plus"></i>
           </div>
           <div class="onboarding-tip-content">
-            <span class="onboarding-tip-key">Scroll</span>
-            <p class="onboarding-tip-desc">Zoom in and out</p>
+            <span class="onboarding-tip-key">스크롤</span>
+            <p class="onboarding-tip-desc">확대 및 축소</p>
           </div>
         </div>
 
@@ -1799,8 +1798,8 @@
             <i class="fa-solid fa-clock"></i>
           </div>
           <div class="onboarding-tip-content">
-            <span class="onboarding-tip-key">Space</span>
-            <p class="onboarding-tip-desc">Hold for slow motion</p>
+            <span class="onboarding-tip-key">스페이스</span>
+            <p class="onboarding-tip-desc">누르고 있으면 슬로우 모션</p>
           </div>
         </div>
 
@@ -1810,7 +1809,7 @@
           </div>
           <div class="onboarding-tip-content">
             <span class="onboarding-tip-key">/?mode=debug</span>
-            <p class="onboarding-tip-desc">Add to URL for controls</p>
+            <p class="onboarding-tip-desc">URL에 추가해 컨트롤 패널 열기</p>
           </div>
         </div>
       </div>
@@ -1819,21 +1818,21 @@
         <label class="onboarding-checkbox">
           <input type="checkbox" id="onboarding-dont-show" />
           <span class="checkbox-custom"></span>
-          <span>Don't show again</span>
+          <span>다시 보지 않기</span>
         </label>
         <button class="onboarding-dismiss" id="onboarding-dismiss">
-          Got it
+          확인
         </button>
       </div>
     </div>
 
     <script>
       const hints = [
-        { html: '<kbd>SCROLL</kbd> to zoom in & out' },
-        { html: '<kbd>DRAG</kbd> to explore all angles' },
-        { html: '<kbd>Hover</kbd> over the bird for magic ✨' },
+        { html: '<kbd>스크롤</kbd>로 확대·축소' },
+        { html: '<kbd>드래그</kbd>로 모든 각도 탐험' },
+        { html: '<kbd>마우스 호버</kbd>로 새에 마법 효과 ✨' },
         {
-          html: '<kbd>SPACE</kbd> <span class="divider">or</span> hold for slow motion',
+          html: '<kbd>스페이스</kbd> <span class="divider">또는</span> 꾹 눌러 슬로우 모션',
         },
       ];
 

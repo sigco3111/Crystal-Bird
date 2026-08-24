@@ -30,7 +30,7 @@ export class LoadingScreen {
 
     if (this.progress >= 100 && !this.isReady) {
       this.isReady = true;
-      this.hintText.textContent = 'Ready to explore';
+      this.hintText.textContent = '탐험 준비 완료';
       this.showButtons();
     }
   }

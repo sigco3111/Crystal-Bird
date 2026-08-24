@@ -59,7 +59,7 @@ export class AudioManager {
 
     const button = document.createElement('button');
     button.className = 'music-btn';
-    button.setAttribute('aria-label', 'Toggle music');
+    button.setAttribute('aria-label', '음악 켜기/끄기');
     button.innerHTML = `
       <div class="music-btn-inner">
         <div class="music-bars">
